@@ -22,6 +22,7 @@ The reference behavior is in `/Users/x1unix/dotfiles/common/bin/darkmode`. That 
 Verified against `@vicinae/api` 0.29.x installed in this project:
 
 - `package.json` declares commands and their `mode`. `"no-view"` runs a command without pushing a UI view; it suits one shot actions. Source entry points may be `.ts` or `.tsx` for a no-view command. The package build code checks for both (`node_modules/@vicinae/api/dist/commands/build/index.js`).
+- Commands can declare `keywords` in the manifest to make them findable by additional search terms. The [Vicinae manifest schema](https://github.com/vicinaehq/vicinae/blob/main/extra/schemas/extension.json) defines this as an array of up to 12 unique strings, each at most 25 characters. This command includes `dark`, `light`, and `theme`.
 - A no-view command can export a default async function. `showHUD(title)` provides short feedback and closes the launcher window. Its type notes that the HUD may not appear in every environment (`node_modules/@vicinae/api/dist/api/controls.d.ts`). Log errors as well so failures remain diagnosable.
 - `npm run dev` calls `vici develop`; `npm run build` calls `vici build`. The `@vicinae/api` package version follows the Vicinae binary version (`node_modules/@vicinae/api/README.md`).
 - `vicinae-env.d.ts` is generated from the manifest and should not be edited by hand.

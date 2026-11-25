@@ -8,11 +8,12 @@
   "author": "x1unix",
   "contributors": [],
   "pastContributors": [],
-  "icon": "extension_icon.png",
+  "icon": "icon.png",
   "commands": [
     {
       "name": "toggle-system-appearance",
       "title": "Toggle System Appearance",
+      "keywords": ["dark", "light", "theme"],
       "description": "Switch between dark and light system appearance",
       "mode": "no-view"
     }
