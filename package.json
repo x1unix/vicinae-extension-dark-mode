@@ -5,6 +5,7 @@
   "description": "An extension to quickly switch between dark and light system appearance.",
   "categories": [],
   "license": "MIT",
+  "platforms": ["macOS", "Linux"],
   "author": "x1unix",
   "contributors": [],
   "pastContributors": [],
